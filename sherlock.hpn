@@ -1,0 +1,15 @@
+                           List of Commands
+                           ================
+
+        CAB <location>     Take cab from Cab Co. to location.
+        CASE               Review case information.
+        FERRY              Take ferry from Yorkshire Ferry to West Landing.
+        GOTO <location>    Walk to location.
+        HELP               Show this file.
+        DHELP              Detailed list of commands & locations.
+        MAP                Examine the map of London.
+        PAGE               Page system operator.
+        PASS               Enter a "sealed" location.
+        QUIT               End the game.
+        STATUS             Examine time & money remaining.
+

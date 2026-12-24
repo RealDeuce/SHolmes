@@ -1,0 +1,386 @@
+
+        Welcome to the Adventures of Sherlock Holmes.  This adventure
+        style game is a little bit different and we think you will enjoy
+        it.
+
+        You are Sherlock Holmes the famous English sleuth.  You may
+        select from a variety of cases.  Each case presents its own set
+        of problems and its method of solving.
+
+        In each case you are given 10 hours to roam the streets of London
+        in search of clues.  As you walk from location to location you
+        will use up time.  In fact, as the game progresses you will
+        slowly become tired and it will take you longer and longer to
+        travel from one location to the next.  The clues you find will
+        take on three forms.  The first is a statement from the person
+        you are interviewing.  These clues may or may not be pertinent to
+        the case.  The second type are fact clues.  These are definitive
+        statements (ie. The killer was a man).  These are always true. 
+        The last type of clue is the coded message.  Thses clues are
+        usually split into several parts and must be put together like a
+        puzzle.  These are also always true.  In some locations, you may
+        find that a location does not contain a clue.  Do not be discour-
+        aged, just continue your search for information.
+
+        Inspector Lestrade of Scotland Yard does not like your "amateur-
+        ish" meddling in police affairs.  He will occasionally post a
+        police officer in front of locations to protect evidence from
+        being disturbed.  You however have a friend at Scotland Yard in
+        Inspector Gregson.  He has given you to inspection passes that
+        will allow you to peek in these locations.  Also anytime you stop
+        by The Yard, he will give you another.  Be wary of the police
+        guards.  On occasion the Inspector will post that at locations
+        that do not contain evidence or clues.
+
+        As an aid to your investigations, you always ask for a 25 pound,
+        up front, retainer to cover your expenses.  This will come in
+        handy if you decide to travel by cab or ferry.  Note that the
+        ferry only goes from The Yorkshire Ferry Co. to The West Landing
+        Pub.  It does not go both ways.
+
+        Watch your time as you travel about.  In most cases you will not
+        have time to go to all of the locations.  When you think you have
+        solved the case, return to 221B Baker Street to test your
+        findings.
+
+        As a last note, I suggest that you take a look at the map of
+        London (MAP command) when you first start.  It will give you an
+        idea of how far apart things are.  Also when you first start you
+        should type "HELP" to get a full list and description of all the
+        commands and locations.
+
+                            List of Commands
+                            ================
+
+   CAB <location>      This command is used to take a cab from the West
+                       London Cab Company to any other location in
+                       London.  The price of the ride depends on the
+                       distance traveled.  Cab rides are four times
+                       faster than walking.
+
+   CASE                This command will allow you to review the case at
+                       hand.  This is the case information that was
+                       presented to you at the beginning of the game.
+
+   FERRY               This command will allow you to transport from the
+                       Yorkshire Ferry to the West Landing Pub.  There is
+                       a 5 pound charge for the crossing, which takes
+                       about 20 minutes in fair weather.
+
+   GOTO <location>     This command is used to move from one place to
+                       another in London.  The mode of travel is walking. 
+                       Mr. Holmes does have a tendency to tire after
+                       walking long distances and therefore it will take
+                       longer to travel as the case progresses.
+
+   HELP                This command will present this list of commands to
+                       you.  This does take time, as Mr. Holmes is
+                       consulting his notes.
+
+   MAP                 This command will display a map of Holmes' London. 
+                       The map will show you where all locations are and
+                       the roads that connect them.  Again this command
+                       takes time as Mr. Holmes examines the map.
+
+   PASS                This command allows you to present an inspection
+                       pass to any police officer who is guarding a
+                       potential clue site.  These passes were issued by
+                       Inspector Gregson, who is a friend of yours, and
+                       can be obtained (one per trip) to Scotland Yard. 
+                       You start the case with 2 passes.
+
+   QUIT                This command is used to abort the case at hand.
+
+   STATUS              This command is used to find out how you stand
+                       during the case.  It will tell the current time
+                       and how much money you still have.
+
+
+
+
+
+                 List of Locations
+                 =================
+
+   221B Baker Street        This is your home and residence.  Return here
+                            when you think you have solved the crime.
+
+   The Loire Art Gallery    One of London's most popular galleries.  Many
+                            prominent people frequent this location.
+
+   Hillery's Boutique       London's most exclusive women's fashion
+                            store.  All of London's prominent women
+                            come here to shop.
+
+   Scotland Yard            The central headquarters for the English
+                            police.  Inspector Gregson, a friend of
+                            yours, will usually give you an inspection
+                            pass when you stop by.
+
+   The Law Offices of Davidson & Sons  A prominent law firm in London. 
+                            They are the Perry Mason and company of 19th
+                            century London.
+
+   Dartmouth Hotel          This is London's only four star hotel.  It is
+                            frequented by everybody who is anybody while
+                            visiting London.
+
+   The Bank of England      THE bank to use while in London.  Sorry, but
+                            the auto-teller is not working.
+
+   West London Mercantile Co.    A large store were you can buy or sell
+                            anything.  It is located on the West Side.
+
+   Seymore Park             This 10 acres of green is located in central
+                            London near the Dartmouth Hotel.  It is a
+                            crossroads in that part of the city, as it
+                            connects the West Side with the Financial
+                            District.
+
+   British Stock Exchange   This fine old establishment was moved from
+                            the old downtown area to its new location in
+                            the Financial District in 1878.  It is the
+                            cornerstone of finance and industry in
+                            England.
+
+   West London Cab Company  London's largest cab company.  Their modern
+                            carriages are roomy and comfortable and
+                            provide a quick means around town.  Due to
+                            the large number of leased cabs however, you
+                            usually need to go to their location to get a
+                            cab.
+
+   West London Tribune      The only newspaper on the West Side.  This
+                            paper caters to the society page and is
+                            usually full of gossip.
+
+   West Landing Pub         A beautiful location for a night on the town. 
+                            Dine with a view of the Thames, London
+                            Bridge, and the Tower of London.
+
+   Yorkshire Ferry          Old established ferry company in London's
+                            East Side.  For 5 pounds you can ride the
+                            ferry to the West Landing Pub.
+
+   Britanica Shipping Company    Importers and exporters of goods from
+                            around the world.  Located in the older
+                            section of the East Side.
+
+
+                 Locations Synonyms
+                 ==================
+
+           BAKER
+           BAKER ST
+           BAKER ST.
+           BAKER STREET
+           221
+           221 BAKER ST
+           221 BAKER ST.
+           221 BAKER STREET
+           221B
+           221B BAKER ST
+           221B BAKER ST.
+           221B BAKER STREET
+
+           GALLERY
+           ART GALLERY
+           THE ART GALLERY
+           LOIRE GALLERY
+           LOIRE ART GALLERY
+           THE LOIRE ART GALLERY
+           LOIRE
+           THE LOIRE
+           THE LOIRE GALLERY
+
+           BOUTIQUE
+           THE BOUTIQUE
+           HILLERY'S BOUTIQUE
+           HILLERYS BOUTIQUE
+           HILLERY'S
+           HILLERYS
+
+           SCOTLAND YARD
+           THE YARD
+
+           LAWYERS
+           THE LAWYERS
+           DAVIDSON & SONS
+
+           HOTEL
+           THE HOTEL
+           THE DARTMOUTH HOTEL
+           DARTMOUTH HOTEL
+           THE DARTMOUTH
+           DARTMOUTH
+
+           BANK
+           THE BANK
+           BANK OF ENGLAND
+           THE BANK OF ENGLAND
+
+           MERCANTILE
+           MERCANTILE CO
+           MERCANTILE CO.
+           MERCANTILE COMPANY
+           THE MERCANTILE
+           THE MERCANTILE CO
+           THE MERCANTILE CO.
+           THE MERCANTILE COMPANY
+           WEST LONDON MERCANTILE CO
+           WEST LONDON MERCANTILE CO.
+           WEST LONDON MERCANTILE COMPANY
+           LONDON MERCANTILE CO
+           LONDON MERCANTILE CO.
+           LONDON MERCANTILE COMPANY
+           THE WEST LONDON MERCANTILE CO
+           THE WEST LONDON MERCANTILE CO.
+           THE WEST LONDON MERCANTILE COMPANY
+           THE LONDON MERCANTILE CO
+           THE LONDON MERCANTILE CO.
+           THE LONDON MERCANTILE COMPANY
+
+           PARK
+           THE PARK
+           SEYMORE PARK
+           SEYMORE
+
+           EXCHANGE
+           THE EXCHANGE
+           STOCK EXCHANGE
+           THE STOCK EXCHANGE
+           STOCK
+           BRITISH EXCHANGE
+           BRITISH STOCK EXCHANGE
+           THE BRITISH STOCK EXCHANGE
+
+           CAB
+           CAB CO
+           CAB CO.
+           CAB COMPANY
+           LONDON CAB
+           LONDON CAB CO
+           LONDON CAB CO.
+           LONDON CAB COMPANY
+           WEST LONDON CAB
+           WEST LONDON CAB CO
+           WEST LONDON CAB CO.
+           WEST LONDON CAB COMPANY
+           THE CAB
+           THE CAB CO
+           THE CAB CO.
+           THE CAB COMPANY
+           THE LONDON CAB
+           THE LONDON CAB CO
+           THE LONDON CAB CO.
+           THE LONDON CAB COMPANY
+           THE WEST LONDON CAB
+           THE WEST LONDON CAB CO
+           THE WEST LONDON CAB CO.
+           THE WEST LONDON CAB COMPANY
+
+           TRIBUNE
+           THE TRIBUNE
+           LONDON TRIBUNE
+           THE LONDON TRIBUNE
+           THE WEST LONDON TRIBUNE
+           WEST LONDON TRIBUNE
+           NEWSPAPER
+           THE NEWSPAPER
+           LONDON NEWSPAPER
+           THE LONDON NEWSPAPER
+           THE WEST LONDON NEWSPAPER
+           WEST LONDON NEWSPAPER
+           THE WEST LONDON TRIBUNE NEWSPAPER
+           WEST LONDON TRIBUNE NEWSPAPER
+
+           PUB
+           THE PUB
+           WEST LANDING PUB
+           WEST LANDING
+           THE WEST LANDING PUB
+
+           FERRY
+           THE FERRY
+           YORKSHIRE FERRY
+           THE YORKSHIRE FERRY
+
+           SHIPPING CO
+           SHIPPING CO.
+           SHIPPING COMPANY
+           THE SHIPPING CO
+           THE SHIPPING CO.
+           THE SHIPPING COMPANY
+           BRITANICA CO
+           BRITANICA CO.
+           BRITANICA COMPANY
+           THE BRITANICA CO
+           THE BRITANICA CO.
+           THE BRITANICA COMPANY
+           BRITANICA SHIPPING CO
+           BRITANICA SHIPPING CO.
+           BRITANICA SHIPPING COMPANY
+           THE BRITANICA SHIPPING CO
+           THE BRITANICA SHIPPING CO.
+           THE BRITANICA SHIPPING COMPANY
+
+
+			      Map of London
+			      =============
+
+     221B   -------------  Loire	Hillerys ----------------------+
+   Baker St -----+ +-----   Art 	Boutique --+ +---------------+ |      ^
+		 | |	  Gallery		   | |		     | |     ^^
+		 | |				   | |		     | |     ^^
+  +--------------+ +-------------------------------+ |	  Scotland --+ |    ^^^
+  | +-----------------+ +-------+ +-------+ +--------+	    Yard   --+ |   ^^^^
+  | |		      | |	| |	  | |			     | |  ^^^^^
+  | |		      | |    Dartmouth	  | |	  The		     | | ^^^^^
+  | |	 Davidson ----+ |      Hotel	  | +---  Bank		  +--+ |^^^^^^
+  | |	  & Sons  ------+		  | +---   of	       ^^^| +--+^^^^^
+  | |					  | |	 England     ^^^^^| |^^^^^^^
+  | |			       Seymore ---+ |		   ^^^^^^^| |^^^
+  | |	      West		Park   ---+ |		  ^^^^^^^^| +-------+
+  | |	     London			  | +--+	^^^^^^^   +-------+ |
+  | |	  Mercantile Co.	 | |	  +--+ |       ^^^^^^		  | |
+  | |		| |		 | |	     | |      ^^^^^^		  | |
+  | +-----------+ +--------------+ |	    Stock     ^^^^^^^  Yorkshire--+ |
+  +---+ +-----------+ +----------+ |	   Exchange  ^^^^^^^^	 Ferry	--+ |
+      | |	    | | 	 | |		   ^^^^^^^^^		  | |
+      West	   West 	 | +-----  West   ^^^^^^^^^^		  | |
+     London	  London	 +------- Landing ^^^^^^^^^^^^	Britanica + |
+      Cab	  Tribune			  ^^^^^^^^^^^^	Shipping  --+
+    Company	 Newspaper		      ^^^^^^^^^^^^^^^^	 Company
+
+
+
+                              Scoring Info
+                              ============
+
+        The Adventures of Sherlock Holmes is a play rated game.  That is
+        your rating is your total score divided by your total points. 
+        Each case can only be played once for ratings (if you play it
+        again it doesn't count).  You will receive points for the amount
+        of the mystery you solve.  The case is worth 600 points.  You
+        receive points proportionate to the amount you solve.  As an
+        example, a case with for things to solve awards 150 points for
+        each on.  Another case with 3 things to solve receives 200 points
+        for each question correctly solved.  If you solve the entire
+        case, you receive a bonus of 400 points, giving you 1000 points
+        for that case.
+
+        Your rating reflects your deductive reasoning powers and your
+        ability to plan your journey around London.  After the game has
+        been played awhile, only players of 3 or more games will qualify
+        for the top 10 score list.
+
+        As a little hint, plan your moves well.  The farther you walk
+        each move, the more time you burn up.
+
+
+                                 Have fun,
+
+                                      Mycroft
+
+
+Report any bugs or if you have any questions: support@BBSFiles.com

@@ -1,0 +1,172 @@
+
+                  ÉÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ»
+                  º         List of Commands         º
+                  ÈÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ¼
+
+     ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+     ³  CAB <location>       ³  This command is used to take a cab       ³
+     ³                       ³  from the West London Cab Company to      ³
+     ³                       ³  any other location in London.  The       ³
+     ³                       ³  price of the ride depends on the         ³
+     ³                       ³  distance traveled.  Cab rides are        ³
+     ³                       ³  four times faster than walking.          ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  CASE                 ³  This command will allow you to review    ³
+     ³                       ³  the case at hand.  This is the case      ³
+     ³                       ³  information that was presented to you    ³
+     ³                       ³  at the beginning of the game.            ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  FERRY                ³  This command will allow you to transport ³
+     ³                       ³  from the Yorkshire Ferry to the West     ³
+     ³                       ³  Landing Pub.  There is a 5œ charge       ³
+     ³                       ³  for the crossing, which takes about 20   ³
+     ³                       ³  minutes in fair weather.                 ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  GOTO <location>      ³  This command is used to move from one    ³
+     ³                       ³  place to another in London.  The mode    ³
+     ³                       ³  of travel is walking.  Mr. Holmes does   ³
+     ³                       ³  have a tendancy to tire after walking    ³
+     ³                       ³  long distances and therefore it will     ³
+     ³                       ³  take longer to travel as the case        ³
+     ³                       ³  progresses.                              ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  DHELP                ³  This command will present this list of   ³
+     ³                       ³  commands to you.  This does take time,   ³
+     ³                       ³  as Mr. Holmes is consulting his notes.   ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  MAP                  ³  This command will display a map of       ³
+     ³                       ³  Holmes London.  The map will show you    ³
+     ³                       ³  where all locations are and the roads    ³
+     ³                       ³  that connect them.  Again this command   ³
+     ³                       ³  takes time as Mr. Holmes examines the    ³
+     ³                       ³  map.                                     ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  PAGE                 ³  This command will page the system        ³
+     ³                       ³  operator in the event you need help.     ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  PASS                 ³  This command allows you to present an    ³
+     ³                       ³  inspection pass to any police officer    ³
+     ³                       ³  who is guarding a potencial clue site.   ³
+     ³                       ³  These passes were issued by Inspector    ³
+     ³                       ³  Gregson, who is a friend of yours, and   ³
+     ³                       ³  can be obtained (one per trip) at        ³
+     ³                       ³  Scotland Yard.  You start the case with  ³
+     ³                       ³  2 passes.                                ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  QUIT                 ³  This command is used to abort the case   ³
+     ³                       ³  at hand.                                 ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  STATUS               ³  This command is used to find out how     ³
+     ³                       ³  you stand during the case.  It will      ³
+     ³                       ³  tell the the current time and how much   ³
+     ³                       ³  money you still have.                    ³
+     ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+
+
+
+
+
+                  ÉÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ»
+                  º         List of Locations        º
+                  ÈÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ¼
+
+     ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+     ³  221B Baker Street                    ³  This is your home and    ³
+     ³                                       ³  residence.  Return here  ³
+     ³                                       ³  when you think you have  ³
+     ³                                       ³  solved the crime.        ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  The Loire Art Gallery                ³  One of Londons most      ³
+     ³                                       ³  popular galleries.  Many ³
+     ³                                       ³  prominent people frequent³
+     ³                                       ³  this location.           ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  Hillery's Boutique                   ³  Londons most exclusive   ³
+     ³                                       ³  womens fashion store.    ³
+     ³                                       ³  All of Londons prominent ³
+     ³                                       ³  women come here to shop. ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  Scotland Yard                        ³  The central headquarters ³
+     ³                                       ³  for the English police.  ³
+     ³                                       ³  Inspector Gregson, a     ³
+     ³                                       ³  friend of yours, will    ³
+     ³                                       ³  usually give you an      ³
+     ³                                       ³  inspection pass when     ³
+     ³                                       ³  you stop by.             ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  The Law Offices of Davidson & Sons   ³  A prominent law firm in  ³
+     ³                                       ³  London.  They are the    ³
+     ³                                       ³  Perry Mason and company  ³
+     ³                                       ³  of 19th century London.  ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  Dartmouth Hotel                      ³  This is Londons only four³
+     ³                                       ³  star hotel.  It is       ³
+     ³                                       ³  frequented by everybody  ³
+     ³                                       ³  who is anybody while     ³
+     ³                                       ³  visiting London.         ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  The Bank of England                  ³  THE bank to use while in ³
+     ³                                       ³  London.  Sorry, but the  ³
+     ³                                       ³  auto-teller is not       ³
+     ³                                       ³  working.                 ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  West London Mercantile Co.           ³  A large store were you   ³
+     ³                                       ³  can buy or sell anything.³
+     ³                                       ³  It is located on the West³
+     ³                                       ³  Side.                    ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  Seymore Park                         ³  This 10 acres of green is³
+     ³                                       ³  located in central London³
+     ³                                       ³  near the Dartmouth Hotel.³
+     ³                                       ³  It is a crossroads in    ³
+     ³                                       ³  that part of the city, as³
+     ³                                       ³  it connects the West Side³
+     ³                                       ³  with the Financial       ³
+     ³                                       ³  District.                ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  British Stock Exchange               ³  This fine old            ³
+     ³                                       ³  establishement was moved ³
+     ³                                       ³  from the old downtown    ³
+     ³                                       ³  area to its new location ³
+     ³                                       ³  in the Financial District³
+     ³                                       ³  in 1878.  It is the      ³
+     ³                                       ³  cornerstone of finance   ³
+     ³                                       ³  and industry in England. ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  West London Cab Company              ³  London largest cab co..  ³
+     ³                                       ³  Their modern carriages   ³
+     ³                                       ³  are roomy and comfortable³
+     ³                                       ³  and provide a quick means³
+     ³                                       ³  around town.  Due to the ³
+     ³                                       ³  large number of leased   ³
+     ³                                       ³  cabs however, you usually³
+     ³                                       ³  need to go to their      ³
+     ³                                       ³  location to get a cab.   ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  West London Tribune                  ³  The only newspaper on the³
+     ³                                       ³  West Side.  This paper   ³
+     ³                                       ³  caters to the society    ³
+     ³                                       ³  page and is usually full ³
+     ³                                       ³  of gossip.               ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  West Landing Pub                     ³  A beautiful location for ³
+     ³                                       ³  a night on the town.     ³
+     ³                                       ³  Dine with a view of the  ³
+     ³                                       ³  Thames, London Bridge,   ³
+     ³                                       ³  and the Tower of London. ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  Yorkshire Ferry                      ³  Old established ferry co.³
+     ³                                       ³  in Londons East Side.    ³
+     ³                                       ³  For 5œ you can ride the  ³
+     ³                                       ³  ferry to the West Landing³
+     ³                                       ³  Pub.                     ³
+     ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     ³  Britanica Shipping Company           ³  Importers and exporters  ³
+     ³                                       ³  of goods from around the ³
+     ³                                       ³  world.  Located in the   ³
+     ³                                       ³  older section of the East³
+     ³                                       ³  Side.                    ³
+     ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+
+
+

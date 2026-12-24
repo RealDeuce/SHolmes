@@ -1,0 +1,10 @@
+# Preserve the original DOS files byte for byte, including CRLF and CP437.
+*.shl -text whitespace=cr-at-eol
+*.smp -text whitespace=cr-at-eol
+sherlock.??? -text whitespace=cr-at-eol
+times.def -text whitespace=cr-at-eol
+sherlock.cfg.example -text whitespace=cr-at-eol,-blank-at-eof
+FILE_ID.DIZ -text whitespace=cr-at-eol
+
+# The manuals have padded lines and heading underlines up to 23 characters.
+*.doc -text -whitespace conflict-marker-size=24

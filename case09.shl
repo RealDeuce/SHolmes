@@ -1,0 +1,230 @@
+:TITLE
+The Adventure of the Golden Coins               by Mycroft RBBS
+:ENDR
+
+
+:ID_TAG
+009
+:ENDR
+
+
+:CASE
+        Early this morning, a Mr. George Shultz of Dover was found dead
+        in back of the West Landing Pub.  The body had no wounds and did
+        not show any signs of a fight.  In the hand of the dead man was
+        a bag of 10 gold coins.
+
+        Inspector Lestrade, after questioning several people, arrested
+        Jacob Wilson a known thief who was seen at the pub last night.
+        Lestrade has concluded that Wilson attempted to rob Mr. Shultz
+        and then killed him.  He also speculates that someone must have
+        come out of the pub and Wilson was forced to flee.  Lestrade is
+        not sure how Shultz was killed, but he has vowed to prove that
+        it was Wilson.
+
+        Also questioned by Lestrade were Robin Jackson, who works at
+        Hillery's Boutique and had been seeing Shultz; Robert Grant,
+        a stock broker who Mr. Shultz had been seen visiting a few
+        times; Donald Lee, a friend of Mr. Shultz.
+
+        Jacob Wilson has sent you a note pleading for your help.  He
+        insists that he had nothing to do with the entire matter and
+        is just a victim of circumstance.
+
+        In order to prove your clients innocence, you must find out:
+
+                a) Who killed George Shultz
+                b) How was he killed
+                c) What was the motive
+
+        The game is afoot,
+:ENDR
+
+
+:QUESTION_1
+        Who killed George Shultz?
+:ENDR
+
+
+:QUESTION_2
+        How was he killed?
+:ENDR
+
+
+:QUESTION_3
+        What was the motive?
+:ENDR
+
+
+:SOLUTION_1
+Robert Grant
+Mr. Robert Grant
+Mr Robert Grant
+Robert
+Grant
+Mr. Grant
+Mr Grant
+:ENDR
+
+
+:SOLUTION_2
+Poison
+Rat poison
+Poison Coins
+Poison Coin
+Rat poison on coins
+Rat poison on coin
+Coins
+Coin
+:ENDR
+
+
+:SOLUTION_3
+Blackmail
+:ENDR
+
+
+:STORY
+        When Mr. George Shultz arrived in London two months ago he quickly
+        sought out Robert Grant.  Robert and he had grown up together in
+        Dover.  He was very excited to find that Robert had become quite
+        successful here in London and was earning a good wage working at
+        a brokerage house.
+
+        Shultz was a gambler and soon found himself in debt.  He needed to
+        raise cash quickly or face the racketeers.  He decided that he
+        would go to his friend and ask to borrow the money; Grant refused.
+
+        Since Shultz came from the same city as his friend Grant had, he
+        was aware of the time Grant had spent in prison for embezzlement.
+        He knew that Grant would be fired if word of this ever came out.
+        He then decided he would blackmail his friend into giving him the
+        money.
+
+        Although he had only planned on a one time thing, his gambling
+        continued and he began to rely on the blackmail money.
+
+        Grant quickly became tired of paying out the money.  Finally when
+        he was evicted from his apartment for not paying the rent and
+        forced to move into the east side of town, he plotted the murder
+        of his friend.  Relying on his knowledge that Shultz always bit
+        his coins to verify their authenticity, he poisoned the money
+        that he was to pay him that night.
+
+        Murderer: Robert Grant
+        Method  : Poison coins
+        Motive  : Blackmail
+:ENDR
+
+
+:GALLERY
+        George Shultz and his girlfriend Robin Jackson were seen here
+        two nights ago.  They were finally asked to leave as they were
+        having a heated argument and it was disturbing the other people.
+:ENDR
+
+
+:BOUTIQUE
+        Robin Jackson confesses that she and the victim had just broke
+        up.  "He was no good I tell ya", she says, "He would spend all
+        of his time out gambling".  "He was cheap, too", she also confides,
+        "He even bites his coins to make sure their real".
+:ENDR
+
+
+:SCOTLAND
+        Sgt. Percival shows you a coded message that was found behind
+        the pub.  It reads:
+
+        Killer Clue (3 parts)
+
+        III. A famous american general.
+:ENDR
+
+
+:LAWYERS
+        Davidson shows you a code file.  It reads:
+
+        Killer Clue (3 parts)
+
+        I. Another word for steal.
+:ENDR
+
+
+:BANK
+        Bank records show that Robert Grant had once lived in Dover.  He
+        had moved to London two years ago and had transferred his funds
+        from the First Bank of Dover.
+:ENDR
+
+
+:MERCANTILE
+        "Apparently East London is being overrun by rats Mr. Holmes", the
+        clerk tells you.  "Both Donald Lee and Robert Grant have been in
+        recently to buy rat poison since their rooms are infested", she
+        tells you.
+:ENDR
+
+
+:PARK
+        You find a coded note carved on a tree.  It reads:
+
+        Motive Clue (2 parts)
+
+        I. What you see when you turn out the lights
+:ENDR
+
+
+:EXCHANGE
+        Sir Reginald Walton, owner of the brokerage house, tells you that
+        Robert Grant is an excellent employee.  "He is smart and honest",
+        he tells you, "Of course he would have to be if he wanted to keep
+        working for our establishment.".
+:ENDR
+
+
+:CAB
+        The janitor shows you a note he found in cab number 11.  It
+        reads:
+
+        Killer Clue (3 parts)
+
+        II. To feel pain.
+:ENDR
+
+
+:NEWSPAPER
+        An old clipping shows that Robert Grant had at one time spent
+        three years in prison in Dover for embezzlement.
+:ENDR
+
+
+:PUB
+        One of the barmaids tells you that she had often seen George
+        Shultz here with his girlfriend.  He also occasionally met a
+        friend of his from Dover here.  Unfortunately, she could not
+        remember the mans name.
+:ENDR
+
+
+:FERRY
+        The captain of the ship leads you into the crews room.  On the
+        mirror is a coded message.  It reads:
+
+        Motive Clue (2 parts)
+
+        II.  Part of armor made from chains.
+:ENDR
+
+
+:SHIPPING
+        "Robert Grant lives in a flat just down the road", confesses one
+        of the dock workers.  "I was surprised to see him in this part of
+        town", says the worker, "but I then heard he was evicted from his
+        rooms down in the financial district just a month ago.
+:ENDR
+
+
+:ENDC
+
+

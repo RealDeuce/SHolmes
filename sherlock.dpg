@@ -1,0 +1,169 @@
+[1;32;40m
+                  [1;37;40mÉÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ»
+                  [1;37;40mº         [1;32;40mList of Commands         [1;37;40mº
+                  [1;37;40mÈÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ¼
+
+     [1;37;40mÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+     [1;37;40m³  [1;32;40mCAB <location>       [1;37;40m³  [1;32;40mThis command is used to take a cab       [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mfrom the West London Cab Company to      [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40many other location in London.  The       [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mprice of the ride depends on the         [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mdistance traveled.  Cab rides are        [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mfour times faster than walking.          [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mCASE                 [1;37;40m³  [1;32;40mThis command will allow you to review    [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mthe case at hand.  This is the case      [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40minformation that was presented to you    [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mat the beginning of the game.            [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mFERRY                [1;37;40m³  [1;32;40mThis command will allow you to transport [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mfrom the Yorkshire Ferry to the West     [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mLanding Pub.  There is a 5œ charge       [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mfor the crossing, which takes about 20   [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mminutes in fair weather.                 [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mGOTO <location>      [1;37;40m³  [1;32;40mThis command is used to move from one    [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mplace to another in London.  The mode    [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mof travel is walking.  Mr. Holmes does   [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mhave a tendancy to tire after walking    [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mlong distances and therefore it will     [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mtake longer to travel as the case        [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mprogresses.                              [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mDHELP                [1;37;40m³  [1;32;40mThis command will present this list of   [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mcommands to you.  This does take time,   [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mas Mr. Holmes is consulting his notes.   [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mMAP                  [1;37;40m³  [1;32;40mThis command will display a map of       [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mHolmes London.  The map will show you    [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mwhere all locations are and the roads    [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mthat connect them.  Again this command   [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mtakes time as Mr. Holmes examines the    [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mmap.                                     [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mPAGE                 [1;37;40m³  [1;32;40mThis command will page the system        [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40moperator in the event you need help.     [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mPASS                 [1;37;40m³  [1;32;40mThis command allows you to present an    [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40minspection pass to any police officer    [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mwho is guarding a potencial clue site.   [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mThese passes were issued by Inspector    [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mGregson, who is a friend of yours, and   [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mcan be obtained (one per trip) at        [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mScotland Yard.  You start the case with  [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40m2 passes.                                [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mQUIT                 [1;37;40m³  [1;32;40mThis command is used to abort the case   [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mat hand.                                 [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mSTATUS               [1;37;40m³  [1;32;40mThis command is used to find out how     [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40myou stand during the case.  It will      [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mtell the the current time and how much   [1;37;40m³
+     [1;37;40m³                       [1;37;40m³  [1;32;40mmoney you still have.                    [1;37;40m³
+     [1;37;40mÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+
+
+
+                  [1;37;40mÉÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ»
+                  [1;37;40mº         List of Locations        [1;37;40mº
+                  [1;37;40mÈÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ¼
+
+     [1;37;40mÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+     [1;37;40m³  [1;32;40m221B Baker Street                    [1;37;40m³  [1;32;40mThis is your home and    [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mresidence.  Return here  [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mwhen you think you have  [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40msolved the crime.        [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mThe Loire Art Gallery                [1;37;40m³  [1;32;40mOne of Londons most      [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mpopular galleries.  Many [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mprominent people frequent[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mthis location.           [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mHillery's Boutique                   [1;37;40m³  [1;32;40mLondons most exclusive   [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mwomens fashion store.    [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mAll of Londons prominent [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mwomen come here to shop. [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mScotland Yard                        [1;37;40m³  [1;32;40mThe central headquarters [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mfor the English police.  [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mInspector Gregson, a     [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mfriend of yours, will    [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40musually give you an      [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40minspection pass when     [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40myou stop by.             [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mThe Law Offices of Davidson & Sons   [1;37;40m³  [1;32;40mA prominent law firm in  [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mLondon.  They are the    [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mPerry Mason and company  [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mof 19th century London.  [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mDartmouth Hotel                      [1;37;40m³  [1;32;40mThis is Londons only four[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mstar hotel.  It is       [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mfrequented by everybody  [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mwho is anybody while     [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mvisiting London.         [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mThe Bank of England                  [1;37;40m³  [1;32;40mThe bank to use while in [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mLondon.  Sorry, but the  [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mauto-teller is not       [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mworking.                 [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mWest London Mercantile Co.           [1;37;40m³  [1;32;40mA large store were you   [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mcan buy or sell anything.[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mIt is located on the West[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mSide.                    [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mSeymore Park                         [1;37;40m³  [1;32;40mThis 10 acres of green is[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mlocated in central London[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mnear the Dartmouth Hotel.[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mIt is a crossroads in    [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mthat part of the city, as[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mit connects the West Side[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mwith the Financial       [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mDistrict.                [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mBritish Stock Exchange               [1;37;40m³  [1;32;40mThis fine old            [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mestablishement was moved [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mfrom the old downtown    [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40marea to its new location [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40min the Financial District[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40min 1878.  It is the      [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mcornerstone of finance   [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mand industry in England. [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mWest London Cab Company              [1;37;40m³  [1;32;40mLondon largest cab co..  [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mTheir modern carriages   [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mare roomy and comfortable[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mand provide a quick means[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40maround town.  Due to the [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mlarge number of leased   [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mcabs however, you usually[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mneed to go to their      [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mlocation to get a cab.   [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mWest London Tribune                  [1;37;40m³  [1;32;40mThe only newspaper on the[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mWest Side.  This paper   [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mcaters to the society    [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mpage and is usually full [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mof gossip.               [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mWest Landing Pub                     [1;37;40m³  [1;32;40mA beautiful location for [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40ma night on the town.     [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mDine with a view of the  [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mThames, London Bridge,   [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mand the Tower of London. [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mYorkshire Ferry                      [1;37;40m³  [1;32;40mOld established ferry co.[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40min Londons East Side.    [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mFor 5œ you can ride the  [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mferry to the West Landing[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mPub.                     [1;37;40m³
+     [1;37;40mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+     [1;37;40m³  [1;32;40mBritanica Shipping Company           [1;37;40m³  [1;32;40mImporters and exporters  [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mof goods from around the [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mworld.  Located in the   [1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40molder section of the East[1;37;40m³
+     [1;37;40m³                                       [1;37;40m³  [1;32;40mSide.                    [1;37;40m³
+     [1;37;40mÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+
+

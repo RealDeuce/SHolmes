@@ -1,0 +1,238 @@
+:TITLE
+The Adventure of the Mysterious Message         by Mycroft RBBS
+:ENDR
+
+
+:ID_TAG
+007
+:ENDR
+
+
+
+:CASE
+        Early this morning Mrs. Irene La Farge was found strangled to
+        death in her house near Scotland Yard.  Inspector Lestrade has
+        found out, by questioning Paul Richards her chauffeur, that seven
+        people visited the La Farge house the night before.  These
+        include Michael Thompson her lawyer, Frida Gospoten a friend,
+        David White a friend of Thomas her husband, George Whipple who
+        is one of Thomas business associates, Denise Whipple - George's wife,
+        Mark Goddard, her brother-in-law, and Harvey Smith a contractor
+        who is building the La Farge's a new home.
+
+        Inspector Lestrade also found out that Irene was having an
+        affair and has arrested Thomas believing that he discovered the
+        affair and killed her.
+
+        Thomas has contacted you to try and find the real killer.  He
+        sent along a strange letter that he received the morning after
+        the murder.  It reads:
+
+          Dear Mr. La Farge
+
+          I cannot get involved and this note must not fall into
+          the wrong hands.  A Mr. Sherlock Holmes will be able to
+          help you.  Pass him this message:
+
+                         857=6f++7-=39=1742+7
+
+        The letter was unsigned.  In order to save your client, you must
+        determine:
+
+                a) Who killed Irene La Farge
+                b) What did the message say
+                c) Who sent the letter
+
+        The game is afoot...
+:ENDR
+
+
+:QUESTION_1
+        Who killed Irene La Farge?
+:ENDR
+
+
+:QUESTION_2
+        What did the message say?
+:ENDR
+
+
+:QUESTION_3
+        Who sent the letter?
+:ENDR
+
+
+:SOLUTION_1
+Denise Whipple
+Denise
+Mrs. Denise Whipple
+Mrs Denise Whipple
+Mrs. Whipple
+Mrs Whipple
+:ENDR
+
+
+:SOLUTION_2
+The killer is female
+"The killer is female"
+:ENDR
+
+
+:SOLUTION_3
+The maid
+Maid
+Ruth Jeffreys
+Ruth
+Jeffreys
+:ENDR
+
+
+:STORY
+        Denise Whipple found out that her husband George was cheating
+        on her with his business partners wife.  Being a very jealous
+        woman, she went over to the La Farge house herself and saw her
+        husband come out of the house.  That was all she could take, so
+        an hour later she returned and went in on the pretense of a visit
+        and strangled her.
+
+        Unknown to Denise, the La Farge maid Ruth Jeffreys was upstairs
+        and heard the whole affair.  She heard a woman yell at Mrs. La Farge
+        and then heard the struggle.  Being a fearful person, she did
+        not want to be involved in the matter.  When she found out that
+        Mr. La Farge had been charged with the crime, she sent him the
+        note.
+
+        Killer : Denise Whipple
+        Message: The killer is female
+        Sender : Ruth Jeffreys
+:ENDR
+
+
+:GALLERY
+        You find a coded note.  It says:
+
+        Message Clue
+
+        2 --> A
+:ENDR
+
+
+:LAWYERS
+        You find a coded note.  It says:
+
+        Message Clue
+
+        = --> ' '
+:ENDR
+
+
+:HOTEL
+        You find a coded note.  It says:
+
+        Message Clue
+
+        8 --> T
+:ENDR
+
+
+:BANK
+        You find a coded note.  It says:
+
+        Message Clue
+
+        9 --> S
+:ENDR
+
+
+:EXCHANGE
+        You find a coded note.  It says:
+
+        Message Clue
+
+        - --> R
+:ENDR
+
+
+:PARK
+        You find a coded note.  It says:
+
+        Message Clue
+
+        4 --> M
+:ENDR
+
+
+:BOUTIQUE
+        You find a coded note.  It says:
+
+        Message Clue
+
+        + --> L
+:ENDR
+
+
+:SCOTLAND
+        You find a coded note.  It says:
+
+        Message Clue
+
+        6 --> K
+:ENDR
+
+
+:FERRY
+        You find a coded note.  It says:
+
+        Message Clue
+
+        3 --> I
+:ENDR
+
+
+:SHIPPING
+        You find a coded note.  It says:
+
+        Message Clue
+
+        5 --> H
+:ENDR
+
+
+:PUB
+        Ronald Peters, one of the owners of the West Landing Pub, tells
+        you that he lives across from the La Farges and that he knows for
+        certain that their maid, Ruth Jeffreys was at home with
+        Mrs. La Farge the entire night.
+:ENDR
+
+
+:NEWSPAPER
+        You find a coded note.  It says:
+
+        Message Clue
+
+        1 --> F
+:ENDR
+
+
+:MERCANTILE
+        You find a coded note.  It says:
+
+        Message Clue
+
+        7 --> E
+:ENDR
+
+
+:CAB
+        One of the cabbies remembers taking Frida Gospoten to the La Farge
+        house last night.  The reason he remembers, he tells you, is
+        because she is an invalid and is confined to a wheel chair.  "The
+        poor woman has no strength at all Sir", he tells you, "She couldn't
+        even move the wheelchair herself".
+:ENDR
+
+
+:ENDC
+
+

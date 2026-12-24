@@ -1,0 +1,11 @@
+:SYSOP 1000 2330                                         ; Sysops hours
+:LEVEL  006  007  008  008  008  008  008  008           ; Level access classes
+:DAYT   000  000  000  000  000  000  000  000           ; Daily time limits
+:DAYG   001  002  003  003  003  003  003  003           ; Daily game limits
+:WAIT   000  030  030  000  000  000  000  000           ; Time between games
+:TIME  0000  060  060  060  060  060  060  060  120      ; Per game access
+:TIME  0600  000  030  030  030  030  030  030  030      ; Per game access
+:TIME  1000  000  045  045  045  045  045  045  120      ; Per game access
+:TIME  1600  000  030  030  030  030  030  030  030      ; Per game access
+:TIME  2000  000  045  045  045  045  045  045  060      ; Per game access
+
